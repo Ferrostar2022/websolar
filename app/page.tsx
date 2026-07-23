@@ -63,7 +63,7 @@ function UsersCounter() {
           +{count.toLocaleString("es-CL")}
         </p>
         <p className="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-slate-300">
-          usuarios descargando SolarApp
+          Usuarios SolarApp
         </p>
       </div>
     </div>
@@ -120,9 +120,8 @@ export default function Home() {
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-7 text-slate-300 md:text-lg">
-              SolarApp ayuda a registrar jornada, conducción, esperas,
-              descansos, tareas auxiliares, gastos, viáticos y respaldos
-              laborales en una plataforma simple, clara y trazable.
+              SolarApp ayuda a registrar tu jornada laboral, en una plataforma
+              simple, clara y trazable.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -298,12 +297,12 @@ export default function Home() {
               <h3 className="mt-5 text-2xl font-black">SolarApp Trabajador</h3>
 
               <p className="mt-4 text-4xl font-black text-yellow-400">
-                CLP $3.900{" "}
+                CLP $4.200{" "}
                 <span className="text-base text-slate-400">/ mes</span>
               </p>
 
               <p className="mt-5 leading-7 text-slate-300">
-                Prueba gratis por 10 días. Incluye registro de actividades,
+                Prueba gratis por 15 días. Incluye registro de actividades,
                 indicadores, documentos y reportes PDF.
               </p>
 
